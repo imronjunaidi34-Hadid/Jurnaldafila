@@ -1,27 +1,18 @@
 {
- "id": "./index.html",
- "name": "SMP Darul Fikar - Absensi & Nilai",
- "short_name": "Absensi DF",
- "description": "Absensi & Nilai SMP Darul Fikar Al Latifi",
- "start_url": "./index.html",
- "scope": "./",
- "display": "standalone",
- "orientation": "portrait",
- "background_color": "#F2F2F7",
- "theme_color": "#7C5CD6",
- "lang": "id",
- "icons": [
-  {
-   "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADAAgMAAAAvsoSUAAAADFBMVEX////Zz/OQddx8XNbSuwugAAADSUlEQVR42u1ZPY7UMBT+HA/L30iZgmqFxBGYAyBNDkC5VDRbUFByhD0Cl2AL9hC44AA5AMU2K1FmpAiQNtlHMcnEdt6zvUqEACXNenbel+/7np89zosi3O/KsAAWwAJYAAvgvwEopVTBf8P9PrQrAEBeJTJ08dhv0gB9PI9gAF+H4T7Fg3Nb3cQZHBltEWXwdI8osiABQ+EzDCnqLn8yMjlFQqLIvcZ53LkBniRmqjzbnqSSmfigJK4+dwFJbLm5mrKYopGmqCJPkyNpNGvM3DmSap6hFj2UPKAVPUg7xU7wIFhwTWRxC+4XkzayUgpqBdPybS3XFqCRAfkQNcVDLUfVLKCUAe2EtCIlSXaakJIkO00TslSHwuo5aqkMhbVzpDUctpujlu4pqQmH5dMl1eG4WvTwheju03FIRFTyHir78439VQkAWvKgAACnH49DoOI9uMTvrLFxaoNnwBOLIe1EduExHK/VmOFKnQHnF1DAVWCmu48PqQXeEtXdcFR9rKRLg8epxbcCADqHGquVTBOA74cUURJDA+AWKLqhBGid89UdUHhHrVKU1Ay5bxIkbfrJ8hkQZjgg0xiqXtIGKWfvgh0GJVXDGqjSq3WTzFDYt31JRGRiANMrK7jlIEkqhgUXBqhjgLnf3lpE99ZuUrNu6REVmbsU+811xS0HKMBofkl7DJru+j/d0N++M3/9EAA8AvVDybR2/vsMt37gls9Sd9tzNBKDty89pV8AFNF1N4ztS4eknQDXwi7jS9qgAfAeuOiGsqRDKbygGjglarvhOG7lM5x8VmfAT0gMI6UP3gDAN2nBjT0c+D9A2GUGwNau0h/GW3vDxPLl/Tr5rHFguDH+6g4uILp8/nccTnQ4bvvnejPDIdGkhU1gqEJReo7D+joUtp7jsK6T5s1+pDFJDz5THpqqlKzaDOuUJE0qPp2UJPvx2CQYdXoC+43kuZnpEX+dkCQHoFM8O40QE/fsNnME106DKUPcxFrcNXSCBbchZaIWpvbIco7gVahtZ2KKJncS86giv7lpIopocr9Vh2dtjp5xHrY8R987N+PHlSCDnSjm/UAWKjbufUIWKM/k9w/QBAA7dndWyxvwBbAAFsAC+AcBvwFCigTVSxiuywAAAABJRU5ErkJggg==",
-   "sizes": "192x192",
-   "type": "image/png",
-   "purpose": "any"
-  },
-  {
-   "src": "data:image/png;base64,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",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any"
-  }
- ]
+  "id": "./index.html",
+  "name": "SMP Darul Fikar - Absensi & Nilai",
+  "short_name": "Absensi DF",
+  "description": "Absensi & Nilai SMP Darul Fikar Al Latifi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#7C5CD6",
+  "lang": "id",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
 }
